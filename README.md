@@ -22,10 +22,11 @@ The repository produces two related but distinct families of measures:
 
 ## Results
 
-Explore the [interactive dashboard](https://mvazcar.github.io/spain-labor-underutilization/)
-to switch between quarterly and annual frequency, compare the two definition
-families, inspect values on hover, and download the displayed CSV. Its interface
-is inspired by [Pascal Michaillat's automated dashboard](https://pascalmichaillat.org/dashboard/),
+Explore the [interactive dashboard](https://mvazcar.com/visual/spain-labor-underutilization/)
+to switch between quarterly and annual frequency, inspect levels and
+quarter-on-quarter or year-on-year changes in percentage points, hover over
+observations, and download the source CSV. Its interface is inspired by
+[Pascal Michaillat's automated dashboard](https://pascalmichaillat.org/dashboard/),
 while preserving this repository's chart style.
 
 ### Quarterly
