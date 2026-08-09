@@ -1,0 +1,791 @@
+{
+  "schema_version": 1,
+  "source_page": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176918&idp=1254735976595&menu=resultados&secc=1254736030639",
+  "locked_through": "2026-Q2",
+  "sources": [
+    {
+      "kind": "microdata",
+      "period": "2005-Q1",
+      "filename": "datos_1t05.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t05.zip",
+      "size": 20912719,
+      "sha256": "6bc5de3b329b5b1e6cb7792c6292926d93fa8bfb247d8e39348a3c1a1b3be883"
+    },
+    {
+      "kind": "microdata",
+      "period": "2005-Q2",
+      "filename": "datos_2t05.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t05.zip",
+      "size": 20519510,
+      "sha256": "90826358bfe669c190b94c35784c2bd9d2a85f42206e03ef83859780bbd9308d"
+    },
+    {
+      "kind": "microdata",
+      "period": "2005-Q3",
+      "filename": "datos_3t05.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t05.zip",
+      "size": 19947476,
+      "sha256": "e30ea38f4144ec5af25bfa90fa532d06a589b1f9feac750e54a0833af9b9d2fd"
+    },
+    {
+      "kind": "microdata",
+      "period": "2005-Q4",
+      "filename": "datos_4t05.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t05.zip",
+      "size": 20148284,
+      "sha256": "8007ed195d22a65533cebc954661ab1779f7e58d431082d1abf0e38636957780"
+    },
+    {
+      "kind": "microdata",
+      "period": "2006-Q1",
+      "filename": "datos_1t06.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t06.zip",
+      "size": 20842074,
+      "sha256": "89344186e48377d67b18af6ac271143391317570b1dfa36b3d92e49d4323c975"
+    },
+    {
+      "kind": "microdata",
+      "period": "2006-Q2",
+      "filename": "datos_2t06.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t06.zip",
+      "size": 21665122,
+      "sha256": "c03655ad9d57a66d1ed22dfb06cdef521db52a8fcc551e6073fe3cd6b245e2bc"
+    },
+    {
+      "kind": "microdata",
+      "period": "2006-Q3",
+      "filename": "datos_3t06.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t06.zip",
+      "size": 21293256,
+      "sha256": "3781b26a3e4ec07bf914faad96e32a446532eb7f2a8914511573112b7217f504"
+    },
+    {
+      "kind": "microdata",
+      "period": "2006-Q4",
+      "filename": "datos_4t06.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t06.zip",
+      "size": 21514343,
+      "sha256": "23620cc35e339e9fa44e7f47899934df5af7407e2f1094c795d1cd1892546374"
+    },
+    {
+      "kind": "microdata",
+      "period": "2007-Q1",
+      "filename": "datos_1t07.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t07.zip",
+      "size": 22218411,
+      "sha256": "6c20d8a664736f1d504d35decc53e18a9c2243bed28f88c16056ca7ae30e16c8"
+    },
+    {
+      "kind": "microdata",
+      "period": "2007-Q2",
+      "filename": "datos_2t07.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t07.zip",
+      "size": 22334572,
+      "sha256": "ebbda7935ed54c752ae08773523ff53924e72823a79299622b8374b2160b1a64"
+    },
+    {
+      "kind": "microdata",
+      "period": "2007-Q3",
+      "filename": "datos_3t07.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t07.zip",
+      "size": 22086123,
+      "sha256": "928f35ca7630ae290173881fb706392c8c6679e82e6236bb41184877572da574"
+    },
+    {
+      "kind": "microdata",
+      "period": "2007-Q4",
+      "filename": "datos_4t07.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t07.zip",
+      "size": 22254849,
+      "sha256": "7586735c5702711149cdaa45b2c5e10a50e75b448496436950df680504521de8"
+    },
+    {
+      "kind": "microdata",
+      "period": "2008-Q1",
+      "filename": "datos_1t08.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t08.zip",
+      "size": 22407587,
+      "sha256": "30a1d791d51dd9e5c130d4f1045c46c34488e65ead9a0ac82b05c6094c39af50"
+    },
+    {
+      "kind": "microdata",
+      "period": "2008-Q2",
+      "filename": "datos_2t08.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t08.zip",
+      "size": 22420439,
+      "sha256": "c765aad294f800a4298bbd85c61985ed0bfdc70d0692741e50c033af6ab478ad"
+    },
+    {
+      "kind": "microdata",
+      "period": "2008-Q3",
+      "filename": "datos_3t08.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t08.zip",
+      "size": 22184944,
+      "sha256": "2c56a6c53b13c2cc59e61ee810103dd6a75bbf6e0d8bce3d5d85e7f1e054cb5c"
+    },
+    {
+      "kind": "microdata",
+      "period": "2008-Q4",
+      "filename": "datos_4t08.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t08.zip",
+      "size": 22221114,
+      "sha256": "bbe473cf937e0ad1e484dcaa820d4c6056d1418c2724669b68aebbdec7b7b8d4"
+    },
+    {
+      "kind": "microdata",
+      "period": "2009-Q1",
+      "filename": "datos_1t09.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t09.zip",
+      "size": 22224042,
+      "sha256": "e78e6b09dce7414b79ed5da4dbd47980cdca11dac383fede86b3328ee89216f7"
+    },
+    {
+      "kind": "microdata",
+      "period": "2009-Q2",
+      "filename": "datos_2t09.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t09.zip",
+      "size": 22135354,
+      "sha256": "469c9df3249c095769b9da51dcb5ee99af05160758aa69c26cb7009b78c952cf"
+    },
+    {
+      "kind": "microdata",
+      "period": "2009-Q3",
+      "filename": "datos_3t09.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t09.zip",
+      "size": 23250942,
+      "sha256": "e6cb6e93c352cd51f2e290f0c42b446393861493990cc9f397a35b26d3b4592a"
+    },
+    {
+      "kind": "microdata",
+      "period": "2009-Q4",
+      "filename": "datos_4t09.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t09.zip",
+      "size": 23333376,
+      "sha256": "1ce6c505b15eabddc7059ad72afca162e668a3c37393ce9859a3488fbec91ab5"
+    },
+    {
+      "kind": "microdata",
+      "period": "2010-Q1",
+      "filename": "datos_1t10.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t10.zip",
+      "size": 23249708,
+      "sha256": "17cda9cfa7d3890104b41ca708bbe8c300383cfcf6ee8b2f9398a1556b6f59ed"
+    },
+    {
+      "kind": "microdata",
+      "period": "2010-Q2",
+      "filename": "datos_2t10.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t10.zip",
+      "size": 22787692,
+      "sha256": "d1d9662aa613b493ea8d514e823b1b2a3312bbb855b912435bff3aa2e6edeeb1"
+    },
+    {
+      "kind": "microdata",
+      "period": "2010-Q3",
+      "filename": "datos_3t10.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t10.zip",
+      "size": 22529390,
+      "sha256": "ef890b4b76f768be970337ffe6b174b3268dffe03b5931f3ba6ffb66d8d4720a"
+    },
+    {
+      "kind": "microdata",
+      "period": "2010-Q4",
+      "filename": "datos_4t10.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t10.zip",
+      "size": 22650813,
+      "sha256": "cd43f4b4ee540cac21060e1b3deee1258273d3f22f0faa8d0a84775900020b8f"
+    },
+    {
+      "kind": "microdata",
+      "period": "2011-Q1",
+      "filename": "datos_1t11.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t11.zip",
+      "size": 22705234,
+      "sha256": "a74c2149dd0abf60c5f9093fc1ac7b4170bca194255e73680c63ba91951c4574"
+    },
+    {
+      "kind": "microdata",
+      "period": "2011-Q2",
+      "filename": "datos_2t11.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t11.zip",
+      "size": 22614158,
+      "sha256": "b5151acb71615360ab1d53d0143bb217561927f21ffeae789ad41abc4e5b5812"
+    },
+    {
+      "kind": "microdata",
+      "period": "2011-Q3",
+      "filename": "datos_3t11.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t11.zip",
+      "size": 22240208,
+      "sha256": "d51371806400a006486c050732c4f5361ee949eedbe23b332d3300c0362fc0fa"
+    },
+    {
+      "kind": "microdata",
+      "period": "2011-Q4",
+      "filename": "datos_4t11.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t11.zip",
+      "size": 22077089,
+      "sha256": "ced896b7d2a79142a984d010d3959018ee908a342d524abed5f22c75782902b0"
+    },
+    {
+      "kind": "microdata",
+      "period": "2012-Q1",
+      "filename": "datos_1t12.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t12.zip",
+      "size": 22562721,
+      "sha256": "6108e1524d030f7aad91a636d05bbf0610850d178afba46344eb2d69699a0deb"
+    },
+    {
+      "kind": "microdata",
+      "period": "2012-Q2",
+      "filename": "datos_2t12.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t12.zip",
+      "size": 22569427,
+      "sha256": "3229c0d770b18807304ea9f4daa7403052d8de4d6e9699e357f4a6ba3a520dcc"
+    },
+    {
+      "kind": "microdata",
+      "period": "2012-Q3",
+      "filename": "datos_3t12.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t12.zip",
+      "size": 22243292,
+      "sha256": "b72ad2717b310eed99bba7d2d518f3fd7c45e740ce0c6d2646b3107029828635"
+    },
+    {
+      "kind": "microdata",
+      "period": "2012-Q4",
+      "filename": "datos_4t12.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t12.zip",
+      "size": 22396988,
+      "sha256": "200a8b9c4904a40e7179cdf717d268ea89ae64203d6255a8547e724e5e8b91b2"
+    },
+    {
+      "kind": "microdata",
+      "period": "2013-Q1",
+      "filename": "datos_1t13.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t13.zip",
+      "size": 22471544,
+      "sha256": "bd3aef2b1587bc0f3acf44acfafb8af2c38bba48461ad02c1f2566017025a808"
+    },
+    {
+      "kind": "microdata",
+      "period": "2013-Q2",
+      "filename": "datos_2t13.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t13.zip",
+      "size": 22631019,
+      "sha256": "36ac2f70ad8388717f0dbf4ece85643f8684f657e9edaf729ff2f488aba0ada6"
+    },
+    {
+      "kind": "microdata",
+      "period": "2013-Q3",
+      "filename": "datos_3t13.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t13.zip",
+      "size": 22368402,
+      "sha256": "81501797151d83d9353909de9614ac04574d356831d3561b438769f8af325585"
+    },
+    {
+      "kind": "microdata",
+      "period": "2013-Q4",
+      "filename": "datos_4t13.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t13.zip",
+      "size": 22437203,
+      "sha256": "e42e5686950383f0c5716a00b7e6607ef58564d4a1ed4be48fa512b95309876f"
+    },
+    {
+      "kind": "microdata",
+      "period": "2014-Q1",
+      "filename": "datos_1t14.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t14.zip",
+      "size": 22379452,
+      "sha256": "adc3c01d6f7affca1e1d66b79dffba6a0e603c3447fb747918280c913ddef969"
+    },
+    {
+      "kind": "microdata",
+      "period": "2014-Q2",
+      "filename": "datos_2t14.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t14.zip",
+      "size": 22265044,
+      "sha256": "4db458c0af56508c228b5a50ceb8660548d868c045e96bbe9e518e22874e3db9"
+    },
+    {
+      "kind": "microdata",
+      "period": "2014-Q3",
+      "filename": "datos_3t14.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t14.zip",
+      "size": 21892209,
+      "sha256": "28822508e5392cf58e946f68f25c7abf2d002f7a677a4584e505137ba593f267"
+    },
+    {
+      "kind": "microdata",
+      "period": "2014-Q4",
+      "filename": "datos_4t14.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t14.zip",
+      "size": 21967278,
+      "sha256": "eb2cf3105d33935594f4eec67628406dca8cd8c092f5f1227afe82d66d02d16e"
+    },
+    {
+      "kind": "microdata",
+      "period": "2015-Q1",
+      "filename": "datos_1t15.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t15.zip",
+      "size": 21879728,
+      "sha256": "c992955fda17d9d5fe4a7df5d059a4e7c7f5d4c84df133b091ea66ce2f4cc73a"
+    },
+    {
+      "kind": "microdata",
+      "period": "2015-Q2",
+      "filename": "datos_2t15.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t15.zip",
+      "size": 21632378,
+      "sha256": "731ff92c7433d30b56f347a9b831db661924cd4e1a9e4fab9386a298f153d23a"
+    },
+    {
+      "kind": "microdata",
+      "period": "2015-Q3",
+      "filename": "datos_3t15.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t15.zip",
+      "size": 21225659,
+      "sha256": "1e526921514edf3b7fca2bad8721a714a58eda7d88499df257d3f85f08b31e86"
+    },
+    {
+      "kind": "microdata",
+      "period": "2015-Q4",
+      "filename": "datos_4t15.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t15.zip",
+      "size": 21261206,
+      "sha256": "cf555bd1b9c3f8851a4fab05806b71763f1f15b9693f162137fa21d2c2e84ecd"
+    },
+    {
+      "kind": "microdata",
+      "period": "2016-Q1",
+      "filename": "datos_1t16.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t16.zip",
+      "size": 21076103,
+      "sha256": "103224017548770b3157f7362c6c4fd8684e258824d5c56351a22fbcb10e6954"
+    },
+    {
+      "kind": "microdata",
+      "period": "2016-Q2",
+      "filename": "datos_2t16.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t16.zip",
+      "size": 20920635,
+      "sha256": "a2304d2193cc6fe2eafe752199f92ee544a5b93fcca7dccf54ac88b5a6620d06"
+    },
+    {
+      "kind": "microdata",
+      "period": "2016-Q3",
+      "filename": "datos_3t16.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t16.zip",
+      "size": 21019016,
+      "sha256": "25e8c59ce299357f7844dc9f8b90522326c3a95449bfd942f5162f659c969c0f"
+    },
+    {
+      "kind": "microdata",
+      "period": "2016-Q4",
+      "filename": "datos_4t16.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t16.zip",
+      "size": 20765083,
+      "sha256": "2f658b9654ccec49386fab2e3bf467fc7ef828b902c4cd1ac31b5d8c3cd12989"
+    },
+    {
+      "kind": "microdata",
+      "period": "2017-Q1",
+      "filename": "datos_1t17.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t17.zip",
+      "size": 20918773,
+      "sha256": "27e34ef1facdd6a46a548c4dfd7388cc2415651f49b516db9b3e32c763c254e1"
+    },
+    {
+      "kind": "microdata",
+      "period": "2017-Q2",
+      "filename": "datos_2t17.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t17.zip",
+      "size": 20865836,
+      "sha256": "8554b77459b98ff47ba2101bb6e1eee69db0c0160f6f44532e33ee5d851df477"
+    },
+    {
+      "kind": "microdata",
+      "period": "2017-Q3",
+      "filename": "datos_3t17.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t17.zip",
+      "size": 20800885,
+      "sha256": "08f14ce7a3311ad9a1ac531f5f869cb3c82b931f927145192cc3cfab332d5a91"
+    },
+    {
+      "kind": "microdata",
+      "period": "2017-Q4",
+      "filename": "datos_4t17.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t17.zip",
+      "size": 20899531,
+      "sha256": "d0ecdd257b9b636bab5229f0e52b32cdf53a3438e98bde2d44aad87cc1f05719"
+    },
+    {
+      "kind": "microdata",
+      "period": "2018-Q1",
+      "filename": "datos_1t18.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t18.zip",
+      "size": 21137094,
+      "sha256": "4217a017f59f8296269111bc492106e54f527ba2668a08edf68bad87e88cf334"
+    },
+    {
+      "kind": "microdata",
+      "period": "2018-Q2",
+      "filename": "datos_2t18.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t18.zip",
+      "size": 21216081,
+      "sha256": "9539e5bce7aa8d00c79a4f5fd561759ae2536d288f4b44225c6f50e53521ce9f"
+    },
+    {
+      "kind": "microdata",
+      "period": "2018-Q3",
+      "filename": "datos_3t18.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t18.zip",
+      "size": 21209111,
+      "sha256": "bc327af8f71d3eddea93df1164ca84e6c560941bbbbc71ae6de05874de21ca16"
+    },
+    {
+      "kind": "microdata",
+      "period": "2018-Q4",
+      "filename": "datos_4t18.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t18.zip",
+      "size": 21451122,
+      "sha256": "7ebce01bd8083a76f3552434ba765b5ffd3744913a520ac39064fa6f9cacdbf8"
+    },
+    {
+      "kind": "microdata",
+      "period": "2019-Q1",
+      "filename": "datos_1t19.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t19.zip",
+      "size": 21607043,
+      "sha256": "156345e39bbd4bc44299bf35106125dd7edf0009ed8bea4fb484ae1b23a361da"
+    },
+    {
+      "kind": "microdata",
+      "period": "2019-Q2",
+      "filename": "datos_2t19.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t19.zip",
+      "size": 21616726,
+      "sha256": "1f734be016f9b2f438b8ac5fdb600f137f31bdc049b143937bbfa7328d08c410"
+    },
+    {
+      "kind": "microdata",
+      "period": "2019-Q3",
+      "filename": "datos_3t19.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t19.zip",
+      "size": 21462081,
+      "sha256": "c7c5dbbb20827d1d8a19d891246d39704645bedcd3505b96a913845475a4da15"
+    },
+    {
+      "kind": "microdata",
+      "period": "2019-Q4",
+      "filename": "datos_4t19.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t19.zip",
+      "size": 21488529,
+      "sha256": "0ac6fbbbb2e0d5c107cb4a12c14d585900be2023a340a39a2a5939b795306b35"
+    },
+    {
+      "kind": "microdata",
+      "period": "2020-Q1",
+      "filename": "datos_1t20.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t20.zip",
+      "size": 21000209,
+      "sha256": "b860c1da55ae617344a840798f2ac5ff05306ff1d68ee826ef9fefc9d595c249"
+    },
+    {
+      "kind": "microdata",
+      "period": "2020-Q2",
+      "filename": "datos_2t20.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t20.zip",
+      "size": 19642796,
+      "sha256": "9c64a560dd9d518478b3c8914a87f5164d4f40b4fc13cba7a2b6560aeb0dd61d"
+    },
+    {
+      "kind": "microdata",
+      "period": "2020-Q3",
+      "filename": "datos_3t20.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t20.zip",
+      "size": 19492993,
+      "sha256": "4230ecc1cef90702893e6262657efda3f9353c35d3af204b9ea173b85c5e41d1"
+    },
+    {
+      "kind": "microdata",
+      "period": "2020-Q4",
+      "filename": "datos_4t20.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t20.zip",
+      "size": 19518459,
+      "sha256": "7bd9621d983761d2d2955376ecec6297e0bea8568e42adb0cf1565589490373e"
+    },
+    {
+      "kind": "microdata",
+      "period": "2021-Q1",
+      "filename": "datos_1t21.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t21.zip",
+      "size": 18896441,
+      "sha256": "4815c8ca9565e41803e944b0571205a45dadc390a9a16caf7eec36007be03806"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2021-Q1",
+      "filename": "datos_1t21_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t21_a.zip",
+      "size": 3294169,
+      "sha256": "dddec9ac262e7e24aab0aa51bc6c08259b33b832cb28ef63207c663ae61791c6"
+    },
+    {
+      "kind": "microdata",
+      "period": "2021-Q2",
+      "filename": "datos_2t21.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t21.zip",
+      "size": 18126746,
+      "sha256": "db44725f142557e1c77f930e33f561d852b2586810dd7f7b0a5ec555aa32cb93"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2021-Q2",
+      "filename": "datos_2t21_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t21_a.zip",
+      "size": 3190954,
+      "sha256": "87fa0bd54d87ad11ad851edee97a3573f2d4c0bded076f64f30913460d7bf946"
+    },
+    {
+      "kind": "microdata",
+      "period": "2021-Q3",
+      "filename": "datos_3t21.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t21.zip",
+      "size": 17329212,
+      "sha256": "6b040a31afd3e5248c9a95c7a83a010629bfb519080039109668ccd8629f2418"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2021-Q3",
+      "filename": "datos_3t21_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t21_a.zip",
+      "size": 3054908,
+      "sha256": "97cfe21d8a5880a92d03a0ede1f1bc8f0cca4db7d136ffce8bdd1c408de10e08"
+    },
+    {
+      "kind": "microdata",
+      "period": "2021-Q4",
+      "filename": "datos_4t21.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t21.zip",
+      "size": 17529572,
+      "sha256": "4da863784af63544b8b2b03b5fa0d358bec7515c649e9920b4a02fb57a450c93"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2021-Q4",
+      "filename": "datos_4t21_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t21_a.zip",
+      "size": 3082900,
+      "sha256": "5b7a2b1fdc640c8fd5a057c3f5da1f78e80dbaa57a25cbe57f50b568eaad395a"
+    },
+    {
+      "kind": "microdata",
+      "period": "2022-Q1",
+      "filename": "datos_1t22.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t22.zip",
+      "size": 17418148,
+      "sha256": "e2960818f6d15994d7ffc2abda63ae3a3d911690398fd70238383070ff5f3ca1"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2022-Q1",
+      "filename": "datos_1t22_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t22_a.zip",
+      "size": 3086394,
+      "sha256": "eefd3a6fa3fe445897825dd3329cdc438fe2d838656820854bf75f72a016cc3e"
+    },
+    {
+      "kind": "microdata",
+      "period": "2022-Q2",
+      "filename": "datos_2t22.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t22.zip",
+      "size": 17432818,
+      "sha256": "1a4821e634f8e5814d2aff78a098b4e37b1b4f0bda8680cca0d55b6da31b9450"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2022-Q2",
+      "filename": "datos_2t22_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t22_a.zip",
+      "size": 3082540,
+      "sha256": "37356e44d45ca7bb60ce419750a80975c55e93c088f5f01d6ddeb9c781248b32"
+    },
+    {
+      "kind": "microdata",
+      "period": "2022-Q3",
+      "filename": "datos_3t22.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t22.zip",
+      "size": 17036291,
+      "sha256": "ea5d739258505a88414a4f7214797567bb657da8990fb74c697c778f79154567"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2022-Q3",
+      "filename": "datos_3t22_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t22_a.zip",
+      "size": 3029325,
+      "sha256": "cbd13b21ccf4f4094749472b9a1cb502504a8dcac801e9c60af860950e7f24b8"
+    },
+    {
+      "kind": "microdata",
+      "period": "2022-Q4",
+      "filename": "datos_4t22.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t22.zip",
+      "size": 16976088,
+      "sha256": "22fa826874653452a15a8cf1363e7b47f78f7333e28a04db9f974e12e7c0aa61"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2022-Q4",
+      "filename": "datos_4t22_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t22_a.zip",
+      "size": 3028376,
+      "sha256": "29be78eb6c48622f41d51bb1480531b45d9fa291bfadc458b7eca7d9a4e8e0a9"
+    },
+    {
+      "kind": "microdata",
+      "period": "2023-Q1",
+      "filename": "datos_1t23.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t23.zip",
+      "size": 19679451,
+      "sha256": "3940b1b83eaa8259282324daf20eb0df5466204871a771596675c156447bfa5b"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2023-Q1",
+      "filename": "datos_1t23_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t23_a.zip",
+      "size": 3086896,
+      "sha256": "1570daca9f818a0c0265536ed493ae7f99aabea0a89243292a5ce2787315506f"
+    },
+    {
+      "kind": "microdata",
+      "period": "2023-Q2",
+      "filename": "datos_2t23.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t23.zip",
+      "size": 20449116,
+      "sha256": "de9fc15bc560775b820b50c15e236eaa423a49e7632fbafdd33a78a693354ee4"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2023-Q2",
+      "filename": "datos_2t23_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t23_a.zip",
+      "size": 2993259,
+      "sha256": "a8f378d10e2cfdcb9d00ff9547cbc7a06117ded00fdecaff9c2be999914f25b4"
+    },
+    {
+      "kind": "microdata",
+      "period": "2023-Q3",
+      "filename": "datos_3t23.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t23.zip",
+      "size": 19717991,
+      "sha256": "8dc6d12e89b64476e61a7bf5505835b3aea0d25b9d6b1142cf58309b190ce25b"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2023-Q3",
+      "filename": "datos_3t23_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t23_a.zip",
+      "size": 2882303,
+      "sha256": "573baafc0beae6c764b1dd9de8167ca444e60f85d6024ffd502137781b3d42d4"
+    },
+    {
+      "kind": "microdata",
+      "period": "2023-Q4",
+      "filename": "datos_4t23.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t23.zip",
+      "size": 18948665,
+      "sha256": "c4cea7d5fde121c6f4dc81e73c63d837610e62b9b58c1ca8ca85bb29bec1f404"
+    },
+    {
+      "kind": "weight_annex",
+      "period": "2023-Q4",
+      "filename": "datos_4t23_a.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t23_a.zip",
+      "size": 2858054,
+      "sha256": "962bbfa7e281cb40f9b2fee66bfd53e91251f15c7366477cf58e6759f1ebea7c"
+    },
+    {
+      "kind": "microdata",
+      "period": "2024-Q1",
+      "filename": "datos_1t24.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t24.zip",
+      "size": 19919562,
+      "sha256": "d648a766b3679abc029219747af1eb4722c8dec0b590ec1fd593fb4d2aa5f10b"
+    },
+    {
+      "kind": "microdata",
+      "period": "2024-Q2",
+      "filename": "datos_2t24.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t24.zip",
+      "size": 19453323,
+      "sha256": "39fd367780607792b95f51d3fc9254dd81fd11876b42431cbcf834fb1994e3b4"
+    },
+    {
+      "kind": "microdata",
+      "period": "2024-Q3",
+      "filename": "datos_3t24.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t24.zip",
+      "size": 19163927,
+      "sha256": "0eae8aedd62659bdd8df141efa14fde160384810ccb1c7b36e79aaab0c37513e"
+    },
+    {
+      "kind": "microdata",
+      "period": "2024-Q4",
+      "filename": "datos_4t24.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t24.zip",
+      "size": 19101502,
+      "sha256": "55b502adc0b962442920b051f49478eea9e9def05c819995a694ad5a6e4a559b"
+    },
+    {
+      "kind": "microdata",
+      "period": "2025-Q1",
+      "filename": "datos_1t25.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t25.zip",
+      "size": 19561840,
+      "sha256": "2b1dde952ed4afd1720d9559fef68d3ae249d5e29c278e07b5628ebd8367106a"
+    },
+    {
+      "kind": "microdata",
+      "period": "2025-Q2",
+      "filename": "datos_2t25.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t25.zip",
+      "size": 19318458,
+      "sha256": "b71ad2e5f29c79b39e319ec30c01aa3a888b160f292bf6f579e405dcc8848bf7"
+    },
+    {
+      "kind": "microdata",
+      "period": "2025-Q3",
+      "filename": "datos_3t25.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_3t25.zip",
+      "size": 17497473,
+      "sha256": "90f4cad52e7089e7f356eab0b91d788fb5437281cb1291e5c3ace656a1d5d326"
+    },
+    {
+      "kind": "microdata",
+      "period": "2025-Q4",
+      "filename": "datos_4t25.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_4t25.zip",
+      "size": 17228543,
+      "sha256": "1973be66ce765c14b6208f9a00167983da66d9e7e7847def819d075dc98cce76"
+    },
+    {
+      "kind": "microdata",
+      "period": "2026-Q1",
+      "filename": "datos_1t26.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_1t26.zip",
+      "size": 18332104,
+      "sha256": "d7ad27ab29513894bb332db638f22668bb585f26ed4c08738c05e27a3993853f"
+    },
+    {
+      "kind": "microdata",
+      "period": "2026-Q2",
+      "filename": "datos_2t26.zip",
+      "url": "https://www.ine.es/ftp/microdatos/epa/datos_2t26.zip",
+      "size": 18759508,
+      "sha256": "140cad38d36054f0dda84edd04a16c2db89c6834568a07b809321aeafaf9302f"
+    }
+  ]
+}

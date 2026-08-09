@@ -1,0 +1,49 @@
+{
+  "built_at_utc": "2026-08-09T22:27:14.155164+00:00",
+  "python": "3.14.3",
+  "pandas": "3.0.1",
+  "matplotlib": "3.10.8",
+  "source_lock_sha256": "92b78c462d30d66b2c5b519a25ac660d979f2f8147490eb30fbef2fc09de6648",
+  "outputs": {
+    "data/derived/bls_quarterly.csv": {
+      "size": 13438,
+      "sha256": "f79175a55541041b00fbeb677537213cd1eb50d1717f0291eab37f5805e67535"
+    },
+    "data/derived/bls_annual.csv": {
+      "size": 3722,
+      "sha256": "245aca341fa60a341e94de62b98caf5ea7d8655ffbd3bd1cb943a5bc608cdd6b"
+    },
+    "data/derived/felgueroso_quarterly.csv": {
+      "size": 10923,
+      "sha256": "ee62cd4f40453a091aa6334fb93910baf73f43baeab6989209b8836b2d1ce073"
+    },
+    "data/derived/felgueroso_annual.csv": {
+      "size": 3061,
+      "sha256": "6b7250a5e576b6d0709030fd69bbca8b0ae49723f9f559f5b1d62e6ef6d20f91"
+    },
+    "data/derived/felgueroso_as_published_quarterly.csv": {
+      "size": 9319,
+      "sha256": "095be83724d43c76c5d0767bbab93d0a5860cc706c0d16f2de103a722810a2a4"
+    },
+    "data/derived/felgueroso_as_published_annual.csv": {
+      "size": 2580,
+      "sha256": "3b1b0f2b4815e53e4a522be777bf9fa3cd0c4bf987c332f7eb39e7e139b62a4c"
+    },
+    "figures/bls_quarterly.png": {
+      "size": 526657,
+      "sha256": "023db6b947c933cd4b8f35c53db207070a7aa0ec31f7121358979ef49f504b26"
+    },
+    "figures/bls_annual.png": {
+      "size": 485433,
+      "sha256": "e9ac8ee1630d2c9827f66597bd05a21009f821a081c1ceb6f3d1db4b29852d50"
+    },
+    "figures/felgueroso_quarterly.png": {
+      "size": 429330,
+      "sha256": "18fde6593680c7bf1d80024d19c70317e398481d812e41312488823078e0d46b"
+    },
+    "figures/felgueroso_annual.png": {
+      "size": 408832,
+      "sha256": "54a406d87e3dffc3d5fd22172ab3fb415465977675962adf144005b9ebbcc579"
+    }
+  }
+}
