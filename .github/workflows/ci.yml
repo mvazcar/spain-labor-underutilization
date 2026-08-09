@@ -15,3 +15,4 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements-lock.txt
       - run: python validate.py --offline
+      - run: node --check dashboard.js
