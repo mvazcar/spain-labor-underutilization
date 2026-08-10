@@ -24,10 +24,13 @@ The repository produces two related but distinct families of measures:
 
 Explore the [interactive dashboard](https://mvazcar.com/visual/spain-labor-underutilization/)
 to switch between quarterly and annual frequency, inspect levels and
-quarter-on-quarter or year-on-year changes in percentage points, hover over
-observations, and download the source CSV. Its interface is inspired by
-[Pascal Michaillat's automated dashboard](https://pascalmichaillat.org/dashboard/),
-while preserving this repository's chart style.
+quarter-on-quarter or year-on-year changes in percentage points, show or hide
+individual U1-U6 lines, switch between chart and table views, and download the
+CSV or chart image. The editorial interaction pattern is independently
+implemented and inspired by Our World in Data; it does not include OWID Grapher
+source code. The automated update approach is inspired by
+[Pascal Michaillat's dashboard](https://pascalmichaillat.org/dashboard/), while
+preserving this repository's Helvetica/Arial and ColorBrewer Set1 chart style.
 
 ### Quarterly
 
