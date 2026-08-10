@@ -1,4 +1,4 @@
-# Replication of Felgueroso and Fedea
+# Replication of Felgueroso and FEDEA
 
 ## Sources used
 
@@ -7,8 +7,8 @@ The reconstruction combines three public descriptions:
 1. Felgueroso's 2014 post defines U4 as U3 plus available non-searchers excluded
    for labor-market reasons, U5 as the remaining available people who want work,
    and U6 as U5 plus involuntary part-time workers.
-2. Fedea's Methodological Note 3 formalizes the same operational definitions.
-3. The February 2023 Fedea presentation publishes the 2022 Q4 values shown in
+2. FEDEA's Methodological Note 3 formalizes the same operational definitions.
+3. The February 2023 FEDEA presentation publishes the 2022 Q4 values shown in
    the reference chart.
 
 ## Recovered operational mapping
@@ -48,20 +48,23 @@ Using the later Census-2021 annex weights, the same quarter becomes `12.990346`,
 reproduces the historical publication; the second belongs in a currently
 maintained dashboard.
 
-## Questions that remain genuinely open
+## Details to confirm with the author
 
-The broad construction is no longer unclear. Four implementation details are
-still worth confirming with the author:
+The broad construction is no longer unclear. Five implementation details are
+still worth confirming with the author before treating the documentation as
+final:
 
-1. Does U5 include people who report searching but use only non-active methods
+1. Is U4 exactly the group with `BUSCA=6`, `DESEA=1`, `DISP=1`, and
+   `NBUSCA in {01, 02}`?
+2. Does U5 include people who report searching but use only non-active methods
    (`BUSCA=1`, `FOBACT=6`), or only records with `BUSCA=6`? The published values
    match the latter.
-2. How was the documented 16-74 scope imposed when public quarterly EPA files
-   top-code age at 65+? Was a more detailed restricted extract used, or was the
-   practical scope all people aged 16+?
-3. Do the maintained Fedea series exclude members of the armed forces, as
-   discussed in the comments to the 2014 post?
-4. After the 2024 population-base revision, does Fedea use `FACB2021` for
+3. Does U6 add all employed records with `PARCO1=6` and `PARCO2=05` only to the
+   numerator, without further actual-hours, full-time-desire, or availability
+   screens?
+4. How was the documented 16-74 scope imposed when public quarterly EPA files
+   top-code age at 65+, and were members of the armed forces excluded?
+5. After the 2024 population-base revision, does FEDEA use `FACB2021` for
    2021-2023 in its maintained series while retaining original `FACTOREL` only
    for historical chart replication?
 

@@ -1,4 +1,4 @@
-"""Compute BLS-style U1-U6 rates from Spain's public EPA microdata."""
+"""Compute a BLS-oriented experimental U1-U6 mapping from public EPA microdata."""
 
 from __future__ import annotations
 
@@ -164,7 +164,7 @@ def compute_quarter(df: pd.DataFrame, period: str) -> dict[str, object]:
     )
 
     # U4: INE discouraged workers. EPA does not reveal the BLS prior-12-month
-    # search test, so this remains a transparent BLS-style proxy.
+    # search test, so this remains a transparent BLS-oriented proxy.
     discouraged = aoi == "07"
     discouraged_n = weighted_sum(weight, discouraged)
 
@@ -298,7 +298,7 @@ def plot_rates(results: pd.DataFrame, destination: Path) -> None:
         for index in ticks
     ]
     axis.set_xticks(ticks, tick_labels)
-    axis.set_title("BLS-style measures of labor underutilization — Spain", loc="left")
+    axis.set_title("BLS-oriented experimental labor-underutilization measures — Spain", loc="left")
     axis.set_ylabel("Percent")
     axis.set_ylim(bottom=0)
     axis.tick_params(axis="x", rotation=60)

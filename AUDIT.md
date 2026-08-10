@@ -35,7 +35,7 @@ Published aggregate tables are useful only as validation targets.
 
 ## Replication of the reference chart at 2022 Q4
 
-The Fedea Methodological Note 3 and the chart values identify the operational
+The FEDEA Methodological Note 3 and the chart values identify the operational
 construction. Using the original `FACTOREL` weight vintage available when the
 chart was published gives:
 
@@ -50,7 +50,7 @@ The one-decimal values match exactly. U4 uses non-searchers who want work, are
 available, and report `NBUSCA` 01 or 02. U5 removes the reason restriction. U6
 adds usual part-time workers with `PARCO2=05` only to the numerator.
 
-This operational mapping is broader than the strict observable BLS-style subset.
+This operational mapping is broader than the strict observable BLS-oriented subset.
 Using current `FACB2021` weights, alternative U6 definitions give:
 
 | Added employed group | U6 |
@@ -60,7 +60,7 @@ Using current `FACB2021` weights, alternative U6 definitions give:
 | Same group plus observable desire/availability for 35+ hours | 18.67 |
 | EPA `AOI` time-related underemployment category | 22.68 |
 
-The chart's 21.2 is therefore not a mystery: it is the documented Fedea mapping,
+The chart's 21.2 is therefore not a mystery: it is the documented FEDEA mapping,
 and it can be recovered from the public microdata. It remains an EPA adaptation,
 not a strictly CPS-equivalent BLS U6.
 
@@ -89,5 +89,5 @@ series as 2021 onward.
 - INE structural-subsample documentation: https://www.ine.es/daco/daco42/daco4211/submuestra.pdf
 - INE detailed-microdata service: https://www.ine.es/dyngs/SER/es/index.htm?cid=1902
 - Reference post: https://nadaesgratis.es/felgueroso/subempleo-y-precariedad-indicadores-para-la-recuperaci%C3%B3n
-- Fedea Methodological Note 3: https://laboral.fedea.net/docs/OTMT/2023/OTMT_notas_tecnicas_may23.pdf
-- Fedea February 2023 chart: https://laboral.fedea.net/docs/OTMT/2023/04/OTMT-04_presentacion_Mar23.pdf
+- FEDEA Methodological Note 3: https://laboral.fedea.net/docs/OTMT/2023/OTMT_notas_tecnicas_may23.pdf
+- FEDEA February 2023 chart: https://laboral.fedea.net/docs/OTMT/2023/04/OTMT-04_presentacion_Mar23.pdf

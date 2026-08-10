@@ -12,11 +12,11 @@ every tracked CSV can be rebuilt from the official INE URLs.
 
 The repository produces two related but distinct families of measures:
 
-1. **BLS-style U1-U6 mapped to public EPA variables.** This is the stricter
-   conceptual exercise. Where public EPA variables cannot implement a BLS screen
-   exactly, the output is explicitly labelled as an estimate or proxy.
-2. **Felgueroso/Fedea-style U3-U6.** This reproduces the operational definitions
-   documented by Florentino Felgueroso and Fedea. With the original quarterly
+1. **BLS-oriented experimental U1-U6 mapping.** This follows the BLS conceptual
+   framework. Where public EPA variables cannot implement a BLS screen exactly,
+   the output is explicitly labelled as an estimate or proxy.
+2. **EPA operational U3-U6 (Felgueroso/FEDEA).** This reproduces the operational
+   definitions documented by Florentino Felgueroso and FEDEA. With the original quarterly
    weights, it reproduces the published 2022 Q4 labels exactly after rounding:
    `12.9`, `13.4`, `15.5`, and `21.2`.
 
@@ -81,10 +81,10 @@ before committing an update.
 
 | File | Meaning |
 |---|---|
-| `data/derived/bls_quarterly.csv` | Current-weight quarterly BLS-style U1-U6; U2 is missing before 2021 |
-| `data/derived/bls_annual.csv` | Annual BLS-style U1-U6; the last incomplete year is explicitly marked YTD |
-| `data/derived/felgueroso_quarterly.csv` | Quarterly Felgueroso/Fedea operational U3-U6 with current weights |
-| `data/derived/felgueroso_annual.csv` | Annual Felgueroso/Fedea operational U3-U6 with current weights |
+| `data/derived/bls_quarterly.csv` | Current-weight quarterly BLS-oriented experimental U1-U6 mapping; U2 is missing before 2021 |
+| `data/derived/bls_annual.csv` | Annual BLS-oriented experimental U1-U6 mapping; the last incomplete year is explicitly marked YTD |
+| `data/derived/felgueroso_quarterly.csv` | Quarterly EPA operational U3-U6 (Felgueroso/FEDEA) with current weights |
+| `data/derived/felgueroso_annual.csv` | Annual EPA operational U3-U6 (Felgueroso/FEDEA) with current weights |
 | `data/derived/felgueroso_as_published_*.csv` | Quarterly and annual historical-weight replication files |
 | `figures/*.png` | Quarterly and annual figures generated only from the tracked CSV files |
 | `build_manifest.json` | Runtime versions and SHA-256 hashes of generated outputs |
@@ -102,13 +102,13 @@ year is retained as a transparent year-to-date estimate with
 
 - EPA U3 is the official ILO unemployment rate. It is not a badly measured
   version of a broader concept; U4-U6 answer broader questions.
-- Public quarterly EPA files support the Felgueroso/Fedea operational U3-U6
+- Public quarterly EPA files support the Felgueroso/FEDEA operational U3-U6
   mapping from 2005 onward.
 - Exact BLS U4/U5 require a prior-12-month job-search screen that public EPA does
   not provide.
 - Exact quarterly BLS U2 cannot be built before 2021 because public quarterly
   files omit `RZULT`.
-- Public EPA top-codes age at 65+, so Fedea's documented 16-74 restriction cannot
+- Public EPA top-codes age at 65+, so FEDEA's documented 16-74 restriction cannot
   be imposed exactly from these files.
 
 See [METHOD.md](METHOD.md) for formulas and variables,
@@ -120,8 +120,8 @@ and [AUDIT.md](AUDIT.md) for the public-variable availability audit.
 - [INE EPA public microdata](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176918&idp=1254735976595&menu=resultados&secc=1254736030639)
 - [BLS alternative measures](https://www.bls.gov/lau/stalt.htm)
 - [Felgueroso, 2014](https://nadaesgratis.es/felgueroso/subempleo-y-precariedad-indicadores-para-la-recuperaci%C3%B3n)
-- [Fedea methodological notes, Note 3](https://laboral.fedea.net/docs/OTMT/2023/OTMT_notas_tecnicas_may23.pdf)
-- [Fedea February 2023 chart](https://laboral.fedea.net/docs/OTMT/2023/04/OTMT-04_presentacion_Mar23.pdf)
+- [FEDEA methodological notes, Note 3](https://laboral.fedea.net/docs/OTMT/2023/OTMT_notas_tecnicas_may23.pdf)
+- [FEDEA February 2023 chart](https://laboral.fedea.net/docs/OTMT/2023/04/OTMT-04_presentacion_Mar23.pdf)
 
 The supplied `style.py` is included byte-for-byte unchanged. Charts use its
 Helvetica/Arial typography and layout settings, with six readable colors from

@@ -1,4 +1,4 @@
-"""Replicate Felgueroso/Fedea U3-U6 from public quarterly EPA microdata."""
+"""Replicate Felgueroso/FEDEA U3-U6 from public quarterly EPA microdata."""
 
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from epa_u1_u6 import (
 
 
 def compute_quarter(df: pd.DataFrame, period: str) -> dict[str, object]:
-    """Apply the operational definitions in Fedea's Methodological Note 3."""
+    """Apply the operational definitions in FEDEA's Methodological Note 3."""
     weight = pd.to_numeric(code(df, "FACTOREL"), errors="coerce").fillna(0.0)
     aoi = code(df, "AOI").str.zfill(2)
 

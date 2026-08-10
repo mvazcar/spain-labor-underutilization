@@ -35,7 +35,7 @@ LABELS = {
 }
 
 TITLES = {
-    "bls": "BLS-style measures of labor underutilization — Spain",
+    "bls": "BLS-oriented experimental labor-underutilization measures — Spain",
     "felgueroso": "Felgueroso-style labor-underutilization measures — Spain",
 }
 

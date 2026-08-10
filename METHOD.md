@@ -30,9 +30,9 @@ incomplete, it remains in the annual file as a year-to-date observation with
 The public repository tracks only derived CSV files. Raw INE ZIP files and any
 optional Parquet cache are disposable local inputs and are excluded from Git.
 
-## Felgueroso/Fedea operational U3-U6
+## EPA operational U3-U6 (Felgueroso/FEDEA)
 
-Fedea's Methodological Note 3 defines an EPA adaptation of U3-U6. Let:
+FEDEA's Methodological Note 3 defines an EPA adaptation of U3-U6. Let:
 
 - `LF`: employed plus unemployed people;
 - `U`: unemployed people;
@@ -70,7 +70,7 @@ job being available, while retaining the economic-reason role. `NBUSCA=02` is
 being affected by an employment-regulation procedure. `PARCO2=05` is inability
 to find full-time work.
 
-## BLS-style U1-U6
+## BLS-oriented experimental U1-U6 mapping
 
 The stricter series in `epa_u1_u6.py` follows BLS formulas while exposing the
 limits of the public EPA mapping.
@@ -84,15 +84,15 @@ limits of the public EPA mapping.
 | U5 | Available inactive people who want work or searched only passively | Upper-bound proxy |
 | U6 | U5 plus the consistently observable strict part-time-underemployment subset | Lower-bound proxy |
 
-The main difference from the Felgueroso/Fedea U6 is deliberate. The latter adds
-everyone with `PARCO1=6` and `PARCO2=05`. The stricter BLS-style series also
+The main difference from the Felgueroso/FEDEA U6 is deliberate. The latter adds
+everyone with `PARCO1=6` and `PARCO2=05`. The BLS-oriented experimental series also
 requires positive actual hours below 35, a desire for at least 35 hours, and
 availability for more hours. EPA-2021 does not expose every CPS short-hours
 screen consistently, so neither mapping should be labelled an official BLS rate.
 
 ## Population scope
 
-Fedea documents an age scope of 16-74. The public quarterly EPA variable
+FEDEA documents an age scope of 16-74. The public quarterly EPA variable
 `EDAD5` (through 2020) or `EDAD1` (from 2021) groups everyone aged 65 or older
 together. Therefore the public files cannot separate ages 65-74 from ages 75+.
 The reproducible public-file series uses all people with a populated labor-force
@@ -115,6 +115,6 @@ changes relevant to the repository:
 - logical nesting of U3-U6;
 - missing U2 only before 2021;
 - all 86 U3 observations against the official INE rate to two decimals;
-- published Felgueroso/Fedea chart checkpoints;
+- published Felgueroso/FEDEA chart checkpoints;
 - the SHA-256 hash of the unchanged supplied `style.py`;
 - compilation of every pipeline module.
